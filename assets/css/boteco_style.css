@@ -231,11 +231,10 @@ html {
   transform: translateY(-100%);
 }
 
-/* Seasonal lights across the top of the homepage hero. */
+/* Keep the lights below the navigation as it slides in and out. */
 .holiday-lights {
   position: absolute;
-  inset: 0.4rem 0 auto;
-  z-index: 2;
+  inset: calc(100% + 0.4rem) 0 auto;
   display: flex;
   pointer-events: none;
 }
