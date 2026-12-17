@@ -125,6 +125,42 @@ html {
      object-fit: contain;
 }
 
+/* Festive accents for the Specials and Upcoming Events cards. */
+.festive-card-caption {
+  background-color: #fff9f0;
+  border-top: 1px solid #e5c992;
+  border-radius: 0 0 0.5rem 0.5rem;
+}
+
+.festive-heading-mark {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.festive-heading-mark::before,
+.festive-heading-mark::after {
+  content: "";
+}
+
+.festive-heading-mark::before {
+  width: clamp(0.5rem, 3vw, 1.75rem);
+  height: 1px;
+  background-color: #e5c992;
+}
+
+.festive-heading-mark::after {
+  width: 0.65rem;
+  height: 0.65rem;
+  background-color: #b98531;
+  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+}
+
+.festive-heading-mark:last-child {
+  transform: scaleX(-1);
+}
+
 /* Contact section styling */
 .contact-section {
   background-color: var(--color-bg-light);
