@@ -231,16 +231,13 @@ html {
   transform: translateY(-100%);
 }
 
-/* Seasonal lights hang from the bottom edge of the homepage navigation. */
+/* Seasonal lights across the top of the homepage hero. */
 .holiday-lights {
   position: absolute;
-  inset: 100% 0 auto;
+  inset: 0.4rem 0 auto;
+  z-index: 2;
   display: flex;
   pointer-events: none;
-}
-
-.navbar-hidden .holiday-lights {
-  visibility: hidden;
 }
 
 .holiday-light-strand {
