@@ -198,15 +198,15 @@
                 </div>
                 <div class="col-md-4">
                     <div class="menu-card h-100">
-                        <a href="#" data-bs-toggle="modal" data-bs-target="#specialsMenuModal">
-                            <video data-lazy-video muted loop playsinline preload="none" poster="assets/images/placeholders/specials-poster.webp" class="card-img-top" width="400" height="300" aria-label="Chef's specials">
+                        <a class="d-block text-decoration-none" href="assets/menus/christmas-new-year-2026.pdf" data-bs-toggle="modal" data-bs-target="#specialsMenuModal">
+                            <video data-lazy-video muted loop playsinline preload="none" poster="assets/images/placeholders/specials-poster.webp" class="card-img-top" width="400" height="300" aria-hidden="true">
                                 <source data-src="assets/videos/optimized/specials.mp4" type="video/mp4">
                             </video>
+                            <div class="p-3">
+                                <p class="h5 mb-2">Specials</p>
+                                <p class="small">Brazilian Christmas &amp; New Year Menu</p>
+                            </div>
                         </a>
-                        <div class="p-3">
-                            <p class="h5 mb-2">Specials</p>
-                            <p class="small">Seasonal dishes and chef's creations.</p>
-                        </div>
                     </div>
                 </div>
             </div>
@@ -408,37 +408,31 @@
         <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable modal-fullscreen-sm-down">
             <div class="modal-content">
                 <div class="modal-header">
-                    <h3 class="modal-title" id="specialsMenuLabel">Specials Menu</h3>
+                    <h3 class="modal-title" id="specialsMenuLabel">Brazilian Christmas &amp; New Year Menu</h3>
                     <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                 </div>
-                <div class="d-flex justify-content-center align-items-center mb-3">
-                    <button class="prev-btn btn btn-outline-dark me-3" aria-label="Previous">
+                <div class="d-flex flex-wrap justify-content-center align-items-center gap-2 px-2 pt-3">
+                    <button type="button" class="prev-btn btn btn-outline-dark" aria-label="Previous menu page">
                         <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
                             <path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6Z"/>
                         </svg>
                     </button>
-                    <p class="h5 mb-0">Specials Menu</p>
-                    <div class="image-counter"></div>
-                    <button class="next-btn btn btn-outline-dark ms-3" aria-label="Next">
+                    <span class="image-counter" aria-live="polite"></span>
+                    <button type="button" class="next-btn btn btn-outline-dark" aria-label="Next menu page">
                         <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
                             <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6Z"/>
                         </svg>
                     </button>
+                    <a class="btn btn-outline-dark" href="assets/menus/christmas-new-year-2026.pdf" target="_blank" rel="noopener">Open menu PDF</a>
                 </div>
                 <div class="modal-body">
-                    <div id="specialsMenuCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div id="specialsMenuCarousel" class="carousel slide" data-bs-interval="false">
                         <div class="carousel-inner">
                             <div class="carousel-item active">
-                                <picture>
-                                <source srcset="assets/menus/specials-menu-pg1.webp" type="image/webp">
-                                <img loading="lazy" src="assets/menus/specials-menu-pg1.jpg" class="d-block w-100" alt="Specials Menu page 1">
-                                </picture>
+                                <img loading="lazy" src="assets/menus/christmas-new-year-2026-cover-cocktails.webp" class="d-block w-100" alt="Christmas and New Year menu cover and cocktails" width="1870" height="1651">
                             </div>
                             <div class="carousel-item">
-                                <picture>
-                                <source srcset="assets/menus/specials-menu-pg2.webp" type="image/webp">
-                                <img loading="lazy" src="assets/menus/specials-menu-pg2.jpg" class="d-block w-100" alt="Specials Menu page 2">
-                                </picture>
+                                <img loading="lazy" src="assets/menus/christmas-new-year-2026-food.webp" class="d-block w-100" alt="Christmas and New Year starters, mains, sides and dessert" width="1870" height="1651">
                             </div>
                         </div>
                     </div>
@@ -497,10 +491,18 @@
     <section id="events" class="py-5 events-section fade-in-section">
         <div class="container">
             <h2 class="text-center mb-4">Upcoming Events</h2>
-            <!-- Dynamic events grid: cards will be inserted here via JavaScript -->
-            <div id="events-grid" class="row g-4">
-                <!-- If no events images are present, this grid will remain empty and the section will be hidden -->
-            </div>
+            <article id="festive-event" class="card event-card mx-auto mb-4 text-center" style="max-width: 17rem;">
+                <video class="card-img-top w-100 h-auto" controls playsinline preload="none" width="478" height="850"
+                    poster="assets/menus/christmas-new-year-2026-video-poster.webp" aria-label="Boteco's Christmas and New Year menu teaser">
+                    <source src="assets/videos/christmas-new-year-2026.mp4" type="video/mp4">
+                    <a href="assets/videos/christmas-new-year-2026.mp4">Watch the festive menu teaser</a>
+                </video>
+                <div class="card-body">
+                    <h3 class="card-title h5">Brazilian Christmas &amp; New Year Menu</h3>
+                    <p class="card-text">From <time datetime="2026-12-16">16 December</time></p>
+                </div>
+            </article>
+            <div id="events-grid" class="row g-4"></div>
         </div>
     </section>
 
@@ -578,7 +580,7 @@
     </a>
 
     <!-- Consolidated site scripts -->
-    <script src="assets/js/main.min.js?v=20261015-events1" defer></script>
+    <script src="assets/js/main.min.js?v=20261217-festive-events" defer></script>
     <script src="assets/js/lazy-media.min.js?v=20261015-perf1" defer></script>
     <script src="assets/js/outlets.js?v=20260926-7" defer></script>
     <script src="assets/js/intent-tracking.js?v=20261005-1" defer></script>

@@ -29,7 +29,7 @@ function sortByDate(arr) {
 // Render events into the specified container.
 function renderEvents(events, container, basePath, emptyMsg) {
     if (!events || events.length === 0) {
-        container.innerHTML = `<p class="text-center w-100">${emptyMsg}</p>`;
+        container.innerHTML = emptyMsg ? `<p class="text-center w-100">${emptyMsg}</p>` : '';
         return;
     }
     container.innerHTML = '';
@@ -144,7 +144,7 @@ async function loadEvents() {
         eventsGrid,
         null,
         'assets/events',
-        'No upcoming events'
+        document.getElementById('festive-event') ? '' : 'No upcoming events'
     );
 
 }
