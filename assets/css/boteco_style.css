@@ -125,42 +125,6 @@ html {
      object-fit: contain;
 }
 
-/* Festive accents for the Specials and Upcoming Events cards. */
-.festive-card-caption {
-  background-color: #fff9f0;
-  border-top: 1px solid #e5c992;
-  border-radius: 0 0 0.5rem 0.5rem;
-}
-
-.festive-heading-mark {
-  display: inline-flex;
-  flex: none;
-  align-items: center;
-  gap: 0.3rem;
-}
-
-.festive-heading-mark::before,
-.festive-heading-mark::after {
-  content: "";
-}
-
-.festive-heading-mark::before {
-  width: clamp(0.5rem, 3vw, 1.75rem);
-  height: 1px;
-  background-color: #e5c992;
-}
-
-.festive-heading-mark::after {
-  width: 0.65rem;
-  height: 0.65rem;
-  background-color: #b98531;
-  clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
-}
-
-.festive-heading-mark:last-child {
-  transform: scaleX(-1);
-}
-
 /* Contact section styling */
 .contact-section {
   background-color: var(--color-bg-light);
@@ -265,6 +229,82 @@ html {
 
 .navbar-hidden {
   transform: translateY(-100%);
+}
+
+/* Seasonal lights hang from the bottom edge of the homepage navigation. */
+.holiday-lights {
+  position: absolute;
+  inset: 100% 0 auto;
+  display: flex;
+  pointer-events: none;
+}
+
+.navbar-hidden .holiday-lights {
+  visibility: hidden;
+}
+
+.holiday-light-strand {
+  position: relative;
+  flex: 1;
+  height: clamp(0.65rem, 1.8vw, 1.3rem);
+  border-bottom: 1px solid rgba(151, 117, 70, 0.72);
+  border-radius: 0 0 50% 50% / 0 0 100% 100%;
+}
+
+.holiday-light-strand span {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 0.35rem;
+  height: 0.5rem;
+  color: #ffe4a8;
+  background-color: currentColor;
+  border-radius: 45% 45% 55% 55%;
+  box-shadow: 0 0 0.45rem currentColor;
+  transform: translateX(-50%);
+}
+
+.holiday-light-strand span::before {
+  position: absolute;
+  inset: -2px 1px auto;
+  height: 2px;
+  background-color: #705c42;
+  border-radius: 1px;
+  content: "";
+}
+
+.holiday-light-strand span:first-child,
+.holiday-light-strand span:last-child {
+  top: 65%;
+}
+
+.holiday-light-strand span:first-child {
+  left: 12%;
+}
+
+.holiday-light-strand span:nth-child(2),
+.holiday-light-strand span:nth-child(4) {
+  top: 92%;
+}
+
+.holiday-light-strand span:nth-child(2) {
+  left: 31%;
+  color: #ffd289;
+}
+
+.holiday-light-strand span:nth-child(4) {
+  left: 69%;
+  color: #efaba0;
+}
+
+.holiday-light-strand span:last-child {
+  left: 88%;
+}
+
+@media (max-width: 575.98px) {
+  .holiday-light-strand:last-child {
+    display: none;
+  }
 }
 
 /* Navigation links – dark blue by default, golden on hover */
