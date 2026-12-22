@@ -106,54 +106,25 @@
             padding: 15px 20px 25px;
         }
 
-        /* A real, reflowable menu on phones replaces scaled artwork. */
-        .mobile-menu { display: none; }
+
+        /* Portrait artwork for phones, original spreads for larger screens. */
+        .mobile-menu, .mobile-pdf { display: none; }
         @media screen and (max-width: 767px) {
-            body { background: #fffaf3; }
-            .header-inner { padding: 3px 16px; }
-            .logo { width: 82px; }
-            main { max-width: 540px; padding: 18px 16px 26px; }
-            .intro { padding: 0; margin-bottom: 18px; }
-            h1 { font-size: clamp(29px, 7.5vw, 37px); line-height: 1.15; margin-bottom: 18px; }
+            .header-inner { padding: 4px 14px; }
+            .logo { width: 86px; }
+            main { max-width: 540px; padding: 18px 4px 24px; }
+            .intro { padding: 0 12px; margin-bottom: 16px; }
+            h1 { font-size: clamp(29px, 7.5vw, 37px); line-height: 1.15; margin-bottom: 16px; }
             .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
             .btn { padding: 10px 8px; min-height: 48px; font-size: 15px; line-height: 1.25; text-align: center; }
-            .desktop-menu { display: none; }
-            .mobile-menu { display: block; }
-            .menu-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 4px 0 11px; }
-            .menu-jump a {
-                display: inline-flex; align-items: center; min-height: 44px;
-                border-radius: 20px; padding: 7px 12px; text-decoration: none;
-                font-size: 13px; font-weight: 650; color: #003560;
-                border: 1px solid #d6cec2; background: #fff;
-            }
-            .menu-section { scroll-margin-top: 12px; margin: 18px 0 26px; }
-            .menu-section h2 {
-                margin: 0; padding: 10px 12px;
-                text-align: left; font-size: 23px; color: #fff;
-                background: #005aab; border-left: 5px solid #fdb813;
-                border-radius: 5px 5px 0 0;
-            }
-            .menu-note {
-                background: #fff0d3; color: #493410;
-                margin: 0; padding: 12px; font-size: 15px; line-height: 1.45;
-            }
-            .menu-items {
-                list-style: none; margin: 0; padding: 0 12px;
-                border: 1px solid #eadfd0; border-top: 0;
-                border-radius: 0 0 5px 5px; background: white;
-            }
-            .menu-item { padding: 15px 0; }
-            .menu-item + .menu-item { border-top: 1px solid #eadfd0; }
-            .item-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
-            .item-top h3 { margin: 0; flex: 1; min-width: 0; color: #003560; font-size: 17px; line-height: 1.35; font-weight: 700; overflow-wrap: break-word; }
-            .item-price { font-size: 17px; flex: 0 0 auto; font-weight: 750; color: #003560; font-variant-numeric: tabular-nums; }
-            .vegetarian { display: inline-block; color: #21613b; font-size: 13px; font-weight: 650; padding-top: 4px; }
-            .menu-item p { color: #41474b; font-size: 15px; line-height: 1.5; margin: 5px 0 0; }
-            .menu-terms { color: #555; font-size: 13px; line-height: 1.5; margin: 8px 0 22px; }
-            .end-actions { margin-top: 16px; }
+            .desktop-menu, .desktop-pdf { display: none; }
+            .mobile-pdf { display: inline-flex; }
+            .mobile-menu { display: grid; gap: 8px; }
+            .mobile-menu a { display: block; min-width: 0; }
+            .mobile-menu img { display: block; width: 100%; height: auto; }
+            .end-actions { margin: 18px 12px 0; }
         }
         @media screen and (max-width: 340px) {
-            main { padding-left: 12px; padding-right: 12px; }
             .actions { grid-template-columns: 1fr; }
         }
 
@@ -180,143 +151,23 @@
             <h1>Brazilian Christmas &amp; New Year Menu</h1>
             <div class="actions">
                 <a class="btn btn-primary" href="https://tinyurl.com/26vp8xgh" target="_blank" rel="noopener">Reserve a table</a>
-                <a class="btn" href="assets/menus/christmas-new-year-2026.pdf" target="_blank" rel="noopener">View menu PDF</a>
+                <a class="btn desktop-pdf" href="assets/menus/christmas-new-year-2026.pdf" target="_blank" rel="noopener">View menu PDF</a>
+                <a class="btn mobile-pdf" href="assets/menus/christmas-new-year-2026-mobile.pdf" target="_blank" rel="noopener">View menu PDF</a>
             </div>
         </div>
-        <div class="mobile-menu" aria-label="Christmas and New Year menu">
-            <nav class="menu-jump" aria-label="Jump to a menu section">
-                <a href="#starters">Starters</a>
-                <a href="#mains">Mains</a>
-                <a href="#sides">Sides</a>
-                <a href="#dessert">Dessert</a>
-                <a href="#cocktails">Cocktails</a>
-            </nav>
-            <section id="starters" class="menu-section" aria-labelledby="starters-title">
-                <h2 id="starters-title">Starters</h2>
-                <ul class="menu-items">
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Bolinhos de Bacalhau</h3>
-                            <span class="item-price">₹650</span>
-                        </div>
-                        <p>Traditional Brazilian-style fish croquettes.</p>
-                    </li>
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Bolinho de Queijo</h3>
-                            <span class="item-price">₹495</span>
-                        </div>
-                        <span class="vegetarian">Vegetarian</span>
-                        <p>Brazilian cheese balls.</p>
-                    </li>
-                </ul>
-            </section>
-            <section id="mains" class="menu-section" aria-labelledby="mains-title">
-                <h2 id="mains-title">Main Course</h2>
-                <p class="menu-note">Each main course is served with your choice of two traditional Brazilian sides.</p>
-                <ul class="menu-items">
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Citrus-Roasted Christmas Turkey</h3>
-                            <span class="item-price">₹1,890</span>
-                        </div>
-                        <p>Chef’s special roasted turkey, citrus jus.</p>
-                    </li>
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Medalhão de Porco com Molho de Manga</h3>
-                            <span class="item-price">₹890</span>
-                        </div>
-                        <p>Pork tenderloin medallions with mango sauce.</p>
-                    </li>
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Roasted Stuffed Pumpkin</h3>
-                            <span class="item-price">₹640</span>
-                        </div>
-                        <span class="vegetarian">Vegetarian</span>
-                        <p>Oven-roasted pumpkin filled with Brazilian farofa, nuts, herbs and aromatic vegetables.</p>
-                    </li>
-                </ul>
-            </section>
-            <section id="sides" class="menu-section" aria-labelledby="sides-title">
-                <h2 id="sides-title">Traditional Brazilian Sides</h2>
-                <p class="menu-note">Select any two with your main.</p>
-                <ul class="menu-items">
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Brazilian Creamy Potato &amp; Vegetable Salad</h3>
-                        </div>
-                        <span class="vegetarian">Vegetarian</span>
-                    </li>
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Salpicão</h3>
-                        </div>
-                        <p>Traditional creamy chicken salad, carrots, corn, apple, topped with crispy potato sticks.</p>
-                    </li>
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Mom’s Brazilian Lentil Rice</h3>
-                        </div>
-                        <span class="vegetarian">Vegetarian</span>
-                        <p>Traditional Brazilian rice with lentils, topped with slowly caramelised onions. A special family recipe.</p>
-                    </li>
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Christmas Farofa with Nuts</h3>
-                        </div>
-                        <span class="vegetarian">Vegetarian</span>
-                        <p>Toasted cassava flour with butter, aromatic ingredients and assorted nuts.</p>
-                    </li>
-                </ul>
-            </section>
-            <section id="dessert" class="menu-section" aria-labelledby="dessert-title">
-                <h2 id="dessert-title">Dessert</h2>
-                <ul class="menu-items">
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Manjar dos Deuses</h3>
-                            <span class="item-price">₹450</span>
-                        </div>
-                        <p>Delicate coconut pudding served with homemade red berry sauce. A traditional Christmas dessert in Brazil.</p>
-                    </li>
-                </ul>
-            </section>
-            <section id="cocktails" class="menu-section" aria-labelledby="cocktails-title">
-                <h2 id="cocktails-title">Festive Cocktails</h2>
-                <ul class="menu-items">
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Citrus Theory</h3>
-                            <span class="item-price">₹450</span>
-                        </div>
-                        <p>A refreshing, citrus-forward cocktail with soju, vibrant lime notes, fresh aromas and a perfectly balanced zesty finish.</p>
-                    </li>
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Mulled Wine</h3>
-                            <span class="item-price">₹450</span>
-                        </div>
-                        <p>Red wine gently infused with cinnamon, star anise, cloves and fresh orange, creating a warm and aromatic winter cocktail.</p>
-                    </li>
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Scarlet Paradise</h3>
-                            <span class="item-price">₹450</span>
-                        </div>
-                        <p>A tropical floral cocktail blending soju, sweet pineapple with delicate red floral notes, offering a refreshing taste with a vibrant, fruity finish.</p>
-                    </li>
-                    <li class="menu-item">
-                        <div class="item-top">
-                            <h3>Soju Eggnog</h3>
-                            <span class="item-price">₹490</span>
-                        </div>
-                        <p>A rich and creamy festive beverage blending milk, fresh cream, egg yolk and soju, delicately infused with vanilla and nutmeg.</p>
-                    </li>
-                </ul>
-            </section>
-            <p class="menu-terms">Government taxes as applicable. We levy a 10% service charge which is voluntary and at the discretion of customers.</p>
+        <div class="mobile-menu" aria-label="Portrait Christmas and New Year menu">
+            <a href="assets/menus/christmas-new-year-2026-mobile-food.webp" target="_blank" rel="noopener" aria-label="Enlarge starters and main courses">
+                <img src="assets/menus/christmas-new-year-2026-mobile-food.webp" alt="Starters and mains: Bolinhos de Bacalhau 650, Bolinho de Queijo 495, Citrus-Roasted Christmas Turkey 1890, Medalhão de Porco com Molho de Manga 890, Roasted Stuffed Pumpkin 640." width="936" height="1782" fetchpriority="high">
+            </a>
+            <a href="assets/menus/christmas-new-year-2026-mobile-sides-dessert.webp" target="_blank" rel="noopener" aria-label="Enlarge traditional Brazilian sides and dessert">
+                <img src="assets/menus/christmas-new-year-2026-mobile-sides-dessert.webp" alt="Choose any two sides with your main: Brazilian creamy potato and vegetable salad, Salpicão, Mom's Brazilian lentil rice, or Christmas farofa with nuts. Dessert: Manjar dos Deuses 450." width="936" height="1862" loading="lazy">
+            </a>
+            <a href="assets/menus/christmas-new-year-2026-mobile-cocktails.webp" target="_blank" rel="noopener" aria-label="Enlarge the cocktail menu">
+                <img src="assets/menus/christmas-new-year-2026-mobile-cocktails.webp" alt="Cocktails: Citrus Theory 450, Mulled Wine 450, Scarlet Paradise 450, Soju Eggnog 490." width="936" height="2046" loading="lazy">
+            </a>
+            <a href="assets/menus/christmas-new-year-2026-mobile-cover.webp" target="_blank" rel="noopener" aria-label="Enlarge the festive cover">
+                <img src="assets/menus/christmas-new-year-2026-mobile-cover.webp" alt="Boteco's Brazilian Christmas and New Year menu cover" width="936" height="1653" loading="lazy">
+            </a>
         </div>
         <div class="desktop-menu">
         <section aria-label="Food menu">
@@ -343,7 +194,8 @@
         </div>
         <div class="actions end-actions">
             <a class="btn btn-primary" href="https://tinyurl.com/26vp8xgh" target="_blank" rel="noopener">Reserve a table</a>
-            <a class="btn" href="assets/menus/christmas-new-year-2026.pdf" target="_blank" rel="noopener">View menu PDF</a>
+            <a class="btn desktop-pdf" href="assets/menus/christmas-new-year-2026.pdf" target="_blank" rel="noopener">View menu PDF</a>
+                <a class="btn mobile-pdf" href="assets/menus/christmas-new-year-2026-mobile.pdf" target="_blank" rel="noopener">View menu PDF</a>
         </div>
     </main>
     <footer>&copy; 2026 Boteco Restaurants Private Limited.</footer>
